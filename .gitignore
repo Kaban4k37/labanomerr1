@@ -1,0 +1,13 @@
+bin/
+obj/
+obj/
+obj/
+*.txt
+*.user
+*.suo
+*.log
+*.cache
+*.tmp
+packages/
+.vs/
+_ReSharper*/
